@@ -10,7 +10,7 @@ Summary
         letters
 
 Displaying Solution in the GUI for testing purposes:
- - 
+ - #define DIAGNOSTIC_OUTPUT
 
 Data Structures used:
  - Mostly either used simple arrays, or a vectors to store users / words. We chose this method because of 
@@ -18,7 +18,7 @@ Data Structures used:
    words, and it's still snappy.
 
 WOW
- - Easily enough, we were able to introduce a bar char to allow the user to visualize their guess 
+ - Easily enough, we were able to introduce a bar chart to allow the user to visualize their guess 
    distributions. Each bar will be labeled as the ("x tries") and to the right of the bar chart will be 
    the amount of times that they guessed the word in x tries. The table will resize automatically and 
    scales the bars up and down depending on how much data is being rendered.
