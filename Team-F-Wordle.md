@@ -10,7 +10,7 @@ Summary
         letters
 
 Displaying Solution in the GUI for testing purposes:
- - #define DIAGNOSTIC_OUTPUT
+ - #define DIAGNOSTIC_OUTPUT will be the conditional rendering of the Wordle answer in GameBoardWindow.cpp.
 
 Data Structures used:
  - Mostly either used simple arrays, or a vectors to store users / words. We chose this method because of 
